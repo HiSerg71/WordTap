@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "WordTap",
+  "version": "2.0.0",
+  "description": "Double-click a word for a brief translation, or drag over a phrase and click Translate.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://translate.googleapis.com/*"],
+  "background": {"service_worker": "worker.js"},
+  "action": {"default_popup": "settings.html", "default_title": "WordTap settings"},
+  "content_scripts": [{
+    "matches": ["https://*/*","http://*/*"],
+    "all_frames": true,
+    "js": ["selection.js"]
+  }]
+}

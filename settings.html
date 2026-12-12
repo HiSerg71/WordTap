@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>WordTap</title>
+<style>
+body{width:242px;margin:0;padding:20px;font:14px/1.5 system-ui;color:#17233a;background:#fafbff}
+header{display:flex;align-items:center;justify-content:space-between;font-size:20px;font-weight:750;margin-bottom:18px}
+input{accent-color:#5142c5;width:18px;height:18px;vertical-align:middle}
+header label{font-size:13px;font-weight:500}
+select{display:block;width:100%;margin-top:5px;font:inherit;padding:8px;background:white;border:1px solid #c6cce2;border-radius:8px}
+p{font-size:12px;color:#536078;margin:14px 0 0}
+</style>
+<header>WordTap<label><input type="checkbox" id="enabled" checked> Enabled</label></header>
+<label>Translate into<select id="target">
+<option value="ru">Русский</option><option value="uk">Українська</option>
+<option value="en">English</option><option value="pl">Polski</option>
+<option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option>
+</select></label>
+<p><label><input id="quick" type="checkbox" checked> Translate on double-click</label></p>
+<p>Double-clicking a word on a page sends it to Google. Turn this off to always use the button. In text fields, use the button.</p>
+<script src="settings.js"></script></html>
